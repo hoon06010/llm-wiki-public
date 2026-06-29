@@ -1,0 +1,7 @@
+ingest_cache.json
+__pycache__/
+._*
+.claude/
+.DS_Store
+wiki/.obsidian/workspace.json
+wiki/.obsidian/workspace-mobile.json
